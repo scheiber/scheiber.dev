@@ -33,7 +33,11 @@ const Now = () => (
       <h3 className="subheader">Learning</h3>
       <div className="learning-grid">
         <div>
-          <a href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://tryhackme.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img
               className="logo"
               src="/images/logos/tryhackme.png"
@@ -65,7 +69,11 @@ const Now = () => (
           </p>
         </div>
         <div>
-          <a href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://www.coursera.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img
               className="logo"
               src="/images/logos/coursera.png"
@@ -118,7 +126,11 @@ const Now = () => (
       <div className="hobbies-grid">
         <div>
           <h3 className="subheader">Watching</h3>
-          <a href="https://letterboxd.com/js/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://letterboxd.com/js/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img
               className="logo"
               src="/images/logos/letterboxd.png"
@@ -143,14 +155,14 @@ const Now = () => (
         <div>
           <h3 className="subheader">Listening</h3>
           <a
-            href="https://www.last.fm/user/JonScheiber"
+            href="https://soundtrack.automaticman.synology.me/"
             target="_blank"
             rel="noopener noreferrer"
           >
             <img
               className="logo"
-              src="/images/logos/lastfm.png"
-              alt="Last.fm logo"
+              src="/images/logos/koito.png"
+              alt="Koito logo"
               width="158"
               height="40"
             />
@@ -159,11 +171,11 @@ const Now = () => (
             Track what music I'm listening to on{" "}
             <a
               className="text-link"
-              href="https://www.last.fm/user/JonScheiber"
+              href="https://soundtrack.automaticman.synology.me/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Last.fm
+              Koito
             </a>
             .
           </p>
